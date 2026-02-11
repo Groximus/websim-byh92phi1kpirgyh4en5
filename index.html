@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FNAF Menu Replica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Office Gameplay Layer -->
+        <div id="office-layer" class="hidden">
+            <div id="crosshair"></div>
+        </div>
+
+        <div id="monitor-toggle" class="hidden">
+            <img src="/CCCV.png" alt="Toggle Monitor">
+        </div>
+
+        <!-- Camera View Layer (Container for 3D CCTV) -->
+        <div id="camera-layer" class="hidden"></div>
+
+        <!-- Monitor Animation Overlay -->
+        <div id="monitor-animation-overlay" class="hidden"></div>
+
+        <!-- The Static Overlay (GIF) -->
+        <div id="static-overlay"></div>
+
+        <!-- VHS Scan Line -->
+        <div id="vhs-line"></div>
+
+        <!-- Newspaper Transition Layer -->
+        <div id="newspaper-layer"></div>
+
+        <!-- Night Start Screen -->
+        <div id="night-screen" class="hidden">
+            <img src="/time.png" alt="12:00 AM" class="time-img">
+            <img src="/night.png" alt="Night" class="night-img">
+        </div>
+
+        <!-- Loading Layer -->
+        <div id="loading-layer" class="hidden">
+            <img src="/LoadingClock.png" alt="Loading..." class="loading-img">
+        </div>
+
+        <!-- The UI Layer -->
+        <div id="ui-layer">
+            <div class="title-section">
+                <img src="/title.png" alt="Five Nights at Freddy's" class="title-img">
+            </div>
+
+            <nav class="menu-options">
+                <ul>
+                    <li class="menu-item active" data-text="New Game">
+                        <img src="/newgame.png" alt="New Game" class="menu-img">
+                    </li>
+                    <li class="menu-item" data-text="Continue">
+                        <img src="/continue.png" alt="Continue" class="menu-img">
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="version-info">
+                <img src="/version.png" alt="v1.1" class="version-img">
+            </div>
+            <div class="copyright-info">
+                <img src="/copyright.png" alt="Copyright Scott Cawthon" class="copyright-img">
+            </div>
+        </div>
+
+        <!-- Glitch Overlay (Random horizontal bars) -->
+        <div id="glitch-overlay"></div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
